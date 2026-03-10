@@ -1,0 +1,8 @@
+# Core NLP
+spacy>=3.5,<4.0
+
+# spaCy models (install after spacy)
+# python -m spacy download en_core_web_sm
+
+# Utilities
+numpy>=1.24

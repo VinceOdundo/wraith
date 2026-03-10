@@ -1,0 +1,88 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & runtime output
+*.log
+pipeline_log.txt
+humanized_output.txt
+input_extracted.txt
+
+# Microsoft Word temp/lock files
+~$*.docx
+~$*.doc
+
+# Generated output documents
+*.docx
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Secrets
+.env
+*.env
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & runtime output
+*.log
+pipeline_log.txt
+humanized_output.txt
+input_extracted.txt
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Secrets
+.env
+*.env
